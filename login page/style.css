@@ -1,0 +1,39 @@
+body{
+    font-size: Arial;
+    background-color: blueviolet;
+}
+
+.container{
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    text-align: center;
+    border-radius: 8px;
+}
+
+input{
+    width: 90%;
+    margin: 8px;
+    padding:8px;
+
+}
+
+button{
+    width: 95%;
+    padding: 8px;
+    background-color: #4caf50;
+    color: white;
+    border-radius: none;
+}
+
+button:hover{
+    background-color: #4caf50;
+}
+
+#result {
+    margin-top: 10px;
+    color: green;
+
+}
+
